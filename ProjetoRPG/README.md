@@ -3,7 +3,7 @@ Arena RPG — Protótipo de Batalha em Console
 
 Identificação
 Opção escolhida: Opção B — Arena RPG
-Desenvolvedor: Lucas F. dos Santos ( Projeto D&D )
+Desenvolvedor: Lucas F. dos Santos, Lucas Jeronimo ( Projeto D&D )
 
 O projeto foi organizado em diferentes classes dentro do sistema:
 
